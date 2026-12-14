@@ -1,0 +1,13 @@
+[
+  {"id": 2000, "type": "multiple", "level": 1, "points": 1, "question": "In which year did Osama bin Laden die?", "options": ["2008", "2004", "2011", "2012"], "correct": 2},
+  {"id": 2001, "type": "multiple", "level": 1, "points": 1, "question": "In which year was Java first released?", "options": ["1990", "1988", "1995", "2000"], "correct": 2},
+  {"id": 2002, "type": "multiple", "level": 2, "points": 3, "question": "Who is the CEO of Google?", "options": ["Sundar Pichai", "Bill Gates", "Mark Zuckerberg", "Steve Jobs"], "correct": 0},
+  {"id": 2003, "type": "multiple", "level": 1, "points": 1, "question": "In which year was the Android OS released?", "options": ["2008", "2011", "2005", "2012"], "correct": 0},
+  {"id": 2004, "type": "multiple", "level": 1, "points": 1, "question": "Which reggae star died on 11 May 1981?", "options": ["Bob Marley", "Michael Jackson", "Santana", "Elvis Presley"], "correct": 0},
+  {"id": 2005, "type": "multiple", "level": 2, "points": 3, "question": "Which country has the largest area?", "options": ["Russia", "France", "UK", "US"], "correct": 0},
+  {"id": 2006, "type": "truefalse", "level": 2, "points": 3, "question": "Lightning never strikes the same place twice.", "answer": false},
+  {"id": 2007, "type": "truefalse", "level": 3, "points": 5, "question": "Adults have fewer bones than babies do.", "answer": true},
+  {"id": 2008, "type": "truefalse", "level": 2, "points": 3, "question": "Goldfish only have a memory of three seconds.", "answer": false},
+  {"id": 2009, "type": "truefalse", "level": 3, "points": 5, "question": "Humans can't breathe and swallow at the same time.", "answer": true},
+  {"id": 2010, "type": "open", "level": 1, "points": 1, "question": "What is the capital city of Israel?", "answer": "Jerusalem"}
+]
